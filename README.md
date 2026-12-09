@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # CPHEA-Animal-PFAS-PK
 
 This repository accompanies the manuscript, "Estimation of species- and sex-specific PFAS pharmacokinetics in mice, rats, and non-human primates using a Bayesian hierarchical methodology" produced by the Office of Resarch and Development (ORD) Center for Public Health and Environmental Assessment (CPHEA).
